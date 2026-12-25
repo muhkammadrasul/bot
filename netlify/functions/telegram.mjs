@@ -138,7 +138,7 @@ bot.command("start", async (ctx) => {
   const kb = await menuKeyboard("s", ctx.from.id);
   await ctx.reply(
     "Salom! Men quiz botman 🎯\n\n" +
-      "Darsni tanlang, keyin qismini: ▶️ — shu yerda yechish, 👥 — guruhda boshlash\n\n" +
+      "📚 Darajani tanlang, keyin mavzu va testni: ▶️ — shu yerda yechish, 👥 — guruhda boshlash\n\n" +
       "📋 Testlarim / ➕ Yangi test — o'z testlaringizni yaratish va boshqarish\n" +
       "📈 Statistika — natijalaringiz, seriya va nishonlar\n" +
       "👥 Mening guruhlarim — guruhlaringizni boshqarish\n\n" +
