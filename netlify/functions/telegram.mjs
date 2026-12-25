@@ -98,7 +98,7 @@ bot.on("channel_post:text", async (ctx) => {
     if (ok) await updateChat(ctx.chat.id, { time: t });
     await ctx.reply(ok ? `✅ Har bir savolga ${fmtTime(t)} beriladi.` : `⚠️ Masalan: /time 25 (${MIN_TIME}–${MAX_TIME} soniya)`);
   } else if (m[1] === "settings") {
-    await ctx.reply("⚙️ Kanal sozlamalarini botning shaxsiy chatida oching: botga /groups yuboring.");
+    await showPanel(ctx, ctx.chat.id);
   } else if (m[1] === "stop") {
     await stopQuiz(ctx.chat.id);
   } else if (m[2]) {
