@@ -1,0 +1,28 @@
+{
+  "title": "5. A/An (1)",
+  "description": "A va an artikllari",
+  "order": 51,
+  "time": 20,
+  "questions": [
+    {"question":"___ pencil","options":["two","a","an"],"answer":"a","explanation":"Undosh tovush oldidan a."},
+    {"question":"___ apple","options":["a","an","two"],"answer":"an","explanation":"Unli tovush oldidan an."},
+    {"question":"___ teacher","options":["two","a","an"],"answer":"a","explanation":"t undosh → a."},
+    {"question":"___ orange","options":["a","an","two"],"answer":"an","explanation":"o unli → an."},
+    {"question":"___ egg","options":["a","an","two"],"answer":"an","explanation":"e unli → an."},
+    {"question":"___ old house","options":["an","a","two"],"answer":"an","explanation":"old unli tovushdan boshlanadi."},
+    {"question":"___ big elephant","options":["an","two","a"],"answer":"a","explanation":"Artikl keyingi so'zga qarab: big → a."},
+    {"question":"___ useful book","options":["two","an","a"],"answer":"a","explanation":"useful [yu] bilan boshlanadi → a."},
+    {"question":"___ honest man","options":["an","two","a"],"answer":"an","explanation":"honest da h o'qilmaydi → an."},
+    {"question":"___ European city","options":["two","an","a"],"answer":"a","explanation":"European [yu] tovushi → a."},
+    {"question":"___ uniform","options":["a","an","two"],"answer":"a","explanation":"uniform [yu] tovushi → a."},
+    {"question":"___ engineer","options":["a","two","an"],"answer":"an","explanation":"engineer unli tovush → an."},
+    {"question":"___ interesting film","options":["an","two","a"],"answer":"an","explanation":"interesting → an."},
+    {"question":"___ hour","options":["a","an","two"],"answer":"an","explanation":"hour da h o'qilmaydi → an."},
+    {"question":"___ umbrella","options":["two","a","an"],"answer":"an","explanation":"umbrella unli tovush → an."},
+    {"question":"I have got ___ new phone.","options":["a","an","—"],"answer":"a","explanation":"new undosh → a."},
+    {"question":"My mother is ___ accountant.","options":["an","a","—"],"answer":"an","explanation":"accountant unli → an."},
+    {"question":"We live in ___ old house.","options":["—","a","an"],"answer":"an","explanation":"old → an."},
+    {"question":"She is wearing ___ red dress.","options":["an","a","—"],"answer":"a","explanation":"red → a."},
+    {"question":"It is ___ easy question.","options":["—","an","a"],"answer":"an","explanation":"easy unli tovush → an."}
+  ]
+}

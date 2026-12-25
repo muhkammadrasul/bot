@@ -1,0 +1,28 @@
+{
+  "title": "12. Buyruq (2)",
+  "description": "Buyruq gaplar va Let's (2-qism)",
+  "order": 122,
+  "time": 20,
+  "questions": [
+    {"question":"Let's ___ football.","options":["play","playing","to play"],"answer":"play","explanation":"Let's + asosiy shakl."},
+    {"question":"Let's ___ to the park.","options":["go","goes","going"],"answer":"go","explanation":"Let's go."},
+    {"question":"Let's ___ dinner.","options":["cook","cooks","to cook"],"answer":"cook","explanation":"Let's cook."},
+    {"question":"Let's ___ new words.","options":["learn","to learn","learning"],"answer":"learn","explanation":"Let's learn."},
+    {"question":"Let's ___ a taxi.","options":["take","taking","takes"],"answer":"take","explanation":"Let's take."},
+    {"question":"Let's ___ any longer.","options":["don't wait","no wait","not wait"],"answer":"not wait","explanation":"Inkor: Let's not + fe'l."},
+    {"question":"Let's ___ our teacher.","options":["calling","call","calls"],"answer":"call","explanation":"Let's call."},
+    {"question":"Let's nimaning qisqartmasi?","options":["Let is","Let has","Let us"],"answer":"Let us","explanation":"Let's = Let us."},
+    {"question":"You must listen carefully. → ___ carefully.","options":["Listen","To listen","You listens"],"answer":"Listen","explanation":"Buyruq: Listen."},
+    {"question":"You must not park here. → ___ here.","options":["No parks","Not park","Don't park"],"answer":"Don't park","explanation":"Don't park."},
+    {"question":"You should drink more water. → ___ more water.","options":["Drinking","Drinks","Drink"],"answer":"Drink","explanation":"Drink."},
+    {"question":"We can start the lesson. → ___ start the lesson.","options":["Let's","Lets we","Let"],"answer":"Let's","explanation":"Taklif → Let's."},
+    {"question":"You must be on time. → ___ on time.","options":["Be","Being","Are"],"answer":"Be","explanation":"Be on time."},
+    {"question":"You must not make noise. → ___ noise.","options":["Not make","Doesn't make","Don't make"],"answer":"Don't make","explanation":"Don't make."},
+    {"question":"We can watch a film. → ___ a film.","options":["Let's watch","Let watch","Let's to watch"],"answer":"Let's watch","explanation":"Let's watch."},
+    {"question":"It's cold. ___ the window, please.","options":["Closes","Close","Closed"],"answer":"Close","explanation":"Iltimos: Close."},
+    {"question":"I'm hungry. ___ have lunch.","options":["Let's","Let","Don't to"],"answer":"Let's","explanation":"Let's have lunch."},
+    {"question":"The baby is sleeping. ___ so loud.","options":["Don't speak","Speak","Not speak"],"answer":"Don't speak","explanation":"Don't speak."},
+    {"question":"Qaysi gap to'g'ri?","options":["Don't open the box.","Not open the box.","Don't opens the box."],"answer":"Don't open the box.","explanation":"Don't + asosiy shakl."},
+    {"question":"Qaysi gap to'g'ri?","options":["Please help me.","Please to help me.","Please helps me."],"answer":"Please help me.","explanation":"Please + asosiy shakl."}
+  ]
+}

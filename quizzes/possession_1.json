@@ -1,0 +1,28 @@
+{
+  "title": "11. 's / of (1)",
+  "description": "Egalik: 's, s' va of",
+  "order": 111,
+  "time": 20,
+  "questions": [
+    {"question":"\"Madinaning telefoni\" qanday bo'ladi?","options":["phone's Madina","Madina's phone","Madina phone's"],"answer":"Madina's phone","explanation":"Egaga 's qo'shiladi."},
+    {"question":"\"Otamning mashinasi\" qanday bo'ladi?","options":["my car's father","my fathers' car","my father's car"],"answer":"my father's car","explanation":"Bitta ota → father's."},
+    {"question":"\"O'quvchilarning kitoblari\" qanday bo'ladi?","options":["the students's books","the student's books","the students' books"],"answer":"the students' books","explanation":"-s li ko'plikka faqat ' qo'yiladi."},
+    {"question":"\"Bolalarning o'yinchoqlari\" qanday bo'ladi?","options":["the children's toys","the childrens' toys","the children toys'"],"answer":"the children's toys","explanation":"children -s siz ko'plik → 's."},
+    {"question":"\"Ota-onamning bog'i\" qanday bo'ladi?","options":["my parents's garden","my parent's garden","my parents' garden"],"answer":"my parents' garden","explanation":"Ko'plik parents → parents'."},
+    {"question":"\"Itning koptogi\" (bitta it)","options":["the dog's ball","the ball's dog","the dogs ball"],"answer":"the dog's ball","explanation":"Birlik → dog's."},
+    {"question":"Whose pen is this? — It's ___. (Sevara)","options":["Sevara","of Sevara","Sevara's"],"answer":"Sevara's","explanation":"Kimniki → Sevara's."},
+    {"question":"___ phone is this? — Bobur's.","options":["Who's","Who","Whose"],"answer":"Whose","explanation":"Egalik so'rash → Whose."},
+    {"question":"Karim and Nilufar have a daughter, Dilnoza. Dilnoza is ___ daughter.","options":["Nilufar's","Nilufar","of Nilufar"],"answer":"Nilufar's","explanation":"Odam egaligi → 's."},
+    {"question":"Your mother's mother is your ___.","options":["sister","grandmother","aunt"],"answer":"grandmother","explanation":"Onaning onasi — buvi."},
+    {"question":"Your father's brother is your ___.","options":["uncle","aunt","nephew"],"answer":"uncle","explanation":"Otaning akasi — amaki."},
+    {"question":"Your sister's son is your ___.","options":["cousin","nephew","niece"],"answer":"nephew","explanation":"Opaning o'g'li — jiyan (o'g'il)."},
+    {"question":"Your mother's sister is your ___.","options":["uncle","niece","aunt"],"answer":"aunt","explanation":"Onaning singlisi — xola."},
+    {"question":"What is the name ___ your school?","options":["of","'s","at"],"answer":"of","explanation":"Narsalar uchun of."},
+    {"question":"I live in ___ house. (amakim)","options":["my uncle's","of my uncle","my uncle"],"answer":"my uncle's","explanation":"Odam → 's."},
+    {"question":"The ___ is broken. (xonaning derazasi)","options":["room of the window","window of the room","window's room"],"answer":"window of the room","explanation":"Narsa egaligi → of."},
+    {"question":"What is the capital ___ Uzbekistan?","options":["of","on","'s"],"answer":"of","explanation":"the capital of ..."},
+    {"question":"Do you like the colour ___ this shirt?","options":["'s","in","of"],"answer":"of","explanation":"the colour of ..."},
+    {"question":"This is ___ bag. (Aziz)","options":["Aziz's","of Aziz","Aziz"],"answer":"Aziz's","explanation":"Ism + 's."},
+    {"question":"This is the end ___ the story.","options":["'s","to","of"],"answer":"of","explanation":"the end of ..."}
+  ]
+}

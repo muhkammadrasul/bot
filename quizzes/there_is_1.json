@@ -1,0 +1,28 @@
+{
+  "title": "9. There is (1)",
+  "description": "There is va there are",
+  "order": 91,
+  "time": 20,
+  "questions": [
+    {"question":"___ a park in our town.","options":["There are","It are","There is"],"answer":"There is","explanation":"Birlik → There is."},
+    {"question":"___ two hospitals in our town.","options":["There are","It is","There is"],"answer":"There are","explanation":"Ko'plik → There are."},
+    {"question":"___ a cat on the roof.","options":["There is","There are","They are"],"answer":"There is","explanation":"a cat birlik."},
+    {"question":"___ seven days in a week.","options":["There are","There is","It is"],"answer":"There are","explanation":"seven days ko'plik."},
+    {"question":"___ twelve months in a year.","options":["There is","There are","They is"],"answer":"There are","explanation":"Ko'plik → There are."},
+    {"question":"___ a river in our city.","options":["There is","There are","It are"],"answer":"There is","explanation":"a river birlik."},
+    {"question":"___ some milk in the glass.","options":["There is","They are","There are"],"answer":"There is","explanation":"milk sanalmaydi → is."},
+    {"question":"___ many students in my class.","options":["There are","There is","It is"],"answer":"There are","explanation":"students ko'plik."},
+    {"question":"___ a bus at 9.15.","options":["There are","There is","They are"],"answer":"There is","explanation":"a bus birlik."},
+    {"question":"___ some big shops here.","options":["It is","There are","There is"],"answer":"There are","explanation":"shops ko'plik."},
+    {"question":"___ a university in our town. (yo'q)","options":["There aren't","It aren't","There isn't"],"answer":"There isn't","explanation":"Birlik inkor → There isn't."},
+    {"question":"___ any theatres in our town. (yo'q)","options":["There isn't","There aren't","It isn't"],"answer":"There aren't","explanation":"Ko'plik inkor → aren't."},
+    {"question":"___ any water. We can't make tea.","options":["There are not","There aren't","There isn't"],"answer":"There isn't","explanation":"water sanalmaydi → isn't."},
+    {"question":"___ any chairs in this room. (yo'q)","options":["There isn't","They isn't","There aren't"],"answer":"There aren't","explanation":"chairs ko'plik."},
+    {"question":"___ any sugar in my tea. (yo'q)","options":["There aren't","They aren't","There isn't"],"answer":"There isn't","explanation":"sugar sanalmaydi."},
+    {"question":"___ a board in the classroom?","options":["Is it","Is there","Are there"],"answer":"Is there","explanation":"Birlik savol → Is there."},
+    {"question":"___ any students in the classroom?","options":["Are they","Is there","Are there"],"answer":"Are there","explanation":"Ko'plik savol → Are there."},
+    {"question":"___ a pharmacy near here?","options":["Is it","Are there","Is there"],"answer":"Is there","explanation":"a pharmacy birlik."},
+    {"question":"___ any computers in the office?","options":["Is there","Are it","Are there"],"answer":"Are there","explanation":"computers ko'plik."},
+    {"question":"How many students ___ in your class?","options":["is there","are there","there are"],"answer":"are there","explanation":"How many + are there."}
+  ]
+}

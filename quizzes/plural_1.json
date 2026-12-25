@@ -1,0 +1,28 @@
+{
+  "title": "4. Plural (1)",
+  "description": "Birlik va ko'plik",
+  "order": 41,
+  "time": 20,
+  "questions": [
+    {"question":"book → ___","options":["bookes","books","bookies"],"answer":"books","explanation":"Ko'pchilik otlarga -s qo'shiladi."},
+    {"question":"box → ___","options":["boxies","boxs","boxes"],"answer":"boxes","explanation":"-x bilan tugasa -es qo'shiladi."},
+    {"question":"bus → ___","options":["buss","busies","buses"],"answer":"buses","explanation":"-s bilan tugasa -es."},
+    {"question":"baby → ___","options":["babys","babies","babyes"],"answer":"babies","explanation":"Undosh + y → -ies."},
+    {"question":"day → ___","options":["days","dayes","daies"],"answer":"days","explanation":"Unli + y → faqat -s."},
+    {"question":"wife → ___","options":["wifies","wives","wifes"],"answer":"wives","explanation":"-fe → -ves."},
+    {"question":"potato → ___","options":["potatoes","potaties","potatos"],"answer":"potatoes","explanation":"potato → potatoes."},
+    {"question":"dish → ___","options":["dishes","dishies","dishs"],"answer":"dishes","explanation":"-sh → -es."},
+    {"question":"man → ___","options":["mans","men","mens"],"answer":"men","explanation":"Noto'g'ri ko'plik: man → men."},
+    {"question":"child → ___","options":["childrens","children","childs"],"answer":"children","explanation":"child → children."},
+    {"question":"woman → ___","options":["womans","womens","women"],"answer":"women","explanation":"woman → women."},
+    {"question":"foot → ___","options":["feets","foots","feet"],"answer":"feet","explanation":"foot → feet."},
+    {"question":"tooth → ___","options":["tooths","teeths","teeth"],"answer":"teeth","explanation":"tooth → teeth."},
+    {"question":"mouse → ___","options":["mice","mouses","mices"],"answer":"mice","explanation":"mouse → mice."},
+    {"question":"goose → ___","options":["geese","gooses","geeses"],"answer":"geese","explanation":"goose → geese."},
+    {"question":"My shoes ___ new.","options":["is","am","are"],"answer":"are","explanation":"Shoes ko'plik → are."},
+    {"question":"The window ___ open.","options":["am","are","is"],"answer":"is","explanation":"Window birlik → is."},
+    {"question":"These children ___ happy.","options":["am","are","is"],"answer":"are","explanation":"Children ko'plik → are."},
+    {"question":"The news ___ good.","options":["is","am","are"],"answer":"is","explanation":"News birlik hisoblanadi → is."},
+    {"question":"His jeans ___ blue.","options":["is","are","am"],"answer":"are","explanation":"Jeans doim ko'plikda → are."}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "1. Alifbo (2)",
+  "description": "Ingliz alifbosi: harflar va talaffuz (2-qism)",
+  "order": 12,
+  "time": 20,
+  "questions": [
+    {"question":"\"C\" harfi qanday aytiladi?","options":["ke","si","es"],"answer":"si","explanation":"C → [si]."},
+    {"question":"\"H\" harfi qanday aytiladi?","options":["xa","eych","ash"],"answer":"eych","explanation":"H → [eych]."},
+    {"question":"\"K\" harfi qanday aytiladi?","options":["key","si","ka"],"answer":"key","explanation":"K → [key]."},
+    {"question":"\"Q\" harfi qanday aytiladi?","options":["key","kyu","ku"],"answer":"kyu","explanation":"Q → [kyu]."},
+    {"question":"\"R\" harfi qanday aytiladi?","options":["ar","or","er"],"answer":"ar","explanation":"R → [ar]."},
+    {"question":"\"U\" harfi qanday aytiladi?","options":["yu","uay","u"],"answer":"yu","explanation":"U → [yu]."},
+    {"question":"\"W\" harfi qanday aytiladi?","options":["vey","vi","dabl-yu"],"answer":"dabl-yu","explanation":"W → [dabl-yu]."},
+    {"question":"\"Y\" harfi qanday aytiladi?","options":["yu","uay","igrek"],"answer":"uay","explanation":"Y → [uay]."},
+    {"question":"\"X\" harfi qanday aytiladi?","options":["iks","ze","eks"],"answer":"eks","explanation":"X → [eks]."},
+    {"question":"\"Z\" harfi qanday aytiladi?","options":["ze","es","zed"],"answer":"zed","explanation":"Z → [zed]."},
+    {"question":"\"apple\" so'zi qaysi harfdan boshlanadi?","options":["a","e","p"],"answer":"a","explanation":"apple → a."},
+    {"question":"\"dog\" so'zi qaysi harfdan boshlanadi?","options":["g","b","d"],"answer":"d","explanation":"dog → d."},
+    {"question":"\"cat\" so'zi qaysi harf bilan tugaydi?","options":["t","a","c"],"answer":"t","explanation":"cat → t."},
+    {"question":"\"pen\" so'zining o'rtasidagi harf qaysi?","options":["p","e","n"],"answer":"e","explanation":"p-e-n."},
+    {"question":"\"sun\" so'zidagi unli harf qaysi?","options":["s","u","n"],"answer":"u","explanation":"sun da u — unli."},
+    {"question":"[bi] deb aytiladigan harf qaysi?","options":["V","P","B"],"answer":"B","explanation":"B → [bi]."},
+    {"question":"[ef] deb aytiladigan harf qaysi?","options":["F","S","V"],"answer":"F","explanation":"F → [ef]."},
+    {"question":"[en] deb aytiladigan harf qaysi?","options":["L","N","M"],"answer":"N","explanation":"N → [en]."},
+    {"question":"[vi] deb aytiladigan harf qaysi?","options":["V","W","B"],"answer":"V","explanation":"V → [vi]."},
+    {"question":"Qaysi so'z alifbo tartibida birinchi turadi?","options":["bee","ant","cat"],"answer":"ant","explanation":"A harfi B va C dan oldin keladi."}
+  ]
+}

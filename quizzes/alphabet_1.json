@@ -1,0 +1,28 @@
+{
+  "title": "1. Alifbo (1)",
+  "description": "Ingliz alifbosi: harflar va talaffuz",
+  "order": 11,
+  "time": 20,
+  "questions": [
+    {"question":"Ingliz alifbosida nechta harf bor?","options":["29","26","24"],"answer":"26","explanation":"Ingliz alifbosida 26 ta harf bor."},
+    {"question":"Ingliz alifbosida nechta asosiy unli harf bor?","options":["6","4","5"],"answer":"5","explanation":"Asosiy unlilar: A, E, I, O, U."},
+    {"question":"Alifboning birinchi harfi qaysi?","options":["B","A","E"],"answer":"A","explanation":"Alifbo A harfidan boshlanadi."},
+    {"question":"Alifboning oxirgi harfi qaysi?","options":["Y","X","Z"],"answer":"Z","explanation":"Alifbo Z harfi bilan tugaydi."},
+    {"question":"A, B, C, ___","options":["D","E","G"],"answer":"D","explanation":"C dan keyin D keladi."},
+    {"question":"E, F, ___, H","options":["I","G","J"],"answer":"G","explanation":"F va H orasida G turadi."},
+    {"question":"J, K, L, ___","options":["N","M","I"],"answer":"M","explanation":"L dan keyin M keladi."},
+    {"question":"P, Q, ___, S","options":["T","O","R"],"answer":"R","explanation":"Q dan keyin R keladi."},
+    {"question":"T, U, V, ___","options":["X","W","Y"],"answer":"W","explanation":"V dan keyin W keladi."},
+    {"question":"W, X, ___, Z","options":["V","Y","U"],"answer":"Y","explanation":"X dan keyin Y keladi."},
+    {"question":"\"A\" harfi qanday aytiladi?","options":["ey","a","ay"],"answer":"ey","explanation":"A → [ey]."},
+    {"question":"\"E\" harfi qanday aytiladi?","options":["ey","e","i"],"answer":"i","explanation":"E → [i]."},
+    {"question":"\"I\" harfi qanday aytiladi?","options":["ay","i","ey"],"answer":"ay","explanation":"I → [ay]."},
+    {"question":"\"G\" harfi qanday aytiladi?","options":["ji","gi","jey"],"answer":"ji","explanation":"G → [ji]."},
+    {"question":"\"J\" harfi qanday aytiladi?","options":["ji","jey","yot"],"answer":"jey","explanation":"J → [jey]."},
+    {"question":"Qaysi biri unli harf?","options":["E","T","K"],"answer":"E","explanation":"E unli harf."},
+    {"question":"Qaysi biri undosh harf?","options":["M","U","A"],"answer":"M","explanation":"M undosh harf."},
+    {"question":"Qaysi qatorda faqat unli harflar bor?","options":["U, V, W","A, E, I","A, B, C"],"answer":"A, E, I","explanation":"A, E, I unlilar."},
+    {"question":"\"book\" so'zidagi unli harf qaysi?","options":["o","k","b"],"answer":"o","explanation":"\"book\" da o — unli harf."},
+    {"question":"\"apple\" so'zida nechta unli harf bor?","options":["1","3","2"],"answer":"2","explanation":"apple: a va e."}
+  ]
+}

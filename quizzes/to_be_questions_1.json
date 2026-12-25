@@ -1,0 +1,28 @@
+{
+  "title": "3. To be? (1)",
+  "description": "\"To be\" bilan savollar va qisqa javoblar",
+  "order": 31,
+  "time": 20,
+  "questions": [
+    {"question":"___ your brother at school?","options":["Is","Am","Are"],"answer":"Is","explanation":"Your brother = he → Is."},
+    {"question":"___ your friends in the garden?","options":["Is","Are","Am"],"answer":"Are","explanation":"Friends (ko'plik) → Are."},
+    {"question":"___ this bag heavy?","options":["Are","Is","Am"],"answer":"Is","explanation":"This bag (birlik) → Is."},
+    {"question":"___ you ready for the test?","options":["Are","Am","Is"],"answer":"Are","explanation":"You bilan → Are."},
+    {"question":"___ I late?","options":["Are","Is","Am"],"answer":"Am","explanation":"I bilan → Am."},
+    {"question":"___ these apples fresh?","options":["Is","Are","Am"],"answer":"Are","explanation":"These apples (ko'plik) → Are."},
+    {"question":"___ the library closed today?","options":["Am","Is","Are"],"answer":"Is","explanation":"The library = it → Is."},
+    {"question":"Where ___ your phone?","options":["are","is","am"],"answer":"is","explanation":"Your phone (birlik) → is."},
+    {"question":"Where ___ my glasses?","options":["am","is","are"],"answer":"are","explanation":"Glasses doim ko'plikda → are."},
+    {"question":"What ___ your favourite food?","options":["am","are","is"],"answer":"is","explanation":"Favourite food (birlik) → is."},
+    {"question":"___ is your English teacher? — Mr Aliyev.","options":["Where","Who","What"],"answer":"Who","explanation":"Odam haqida so'rash → Who."},
+    {"question":"___ is the bank? — Next to the school.","options":["Where","Who","When"],"answer":"Where","explanation":"Joy haqida → Where."},
+    {"question":"___ old is your sister?","options":["Who","What","How"],"answer":"How","explanation":"Yosh so'rash → How old."},
+    {"question":"___ colour is your bike?","options":["Who","What","How"],"answer":"What","explanation":"Rang so'rash → What colour."},
+    {"question":"___ are the children sad? — Because it's raining.","options":["Why","Who","Where"],"answer":"Why","explanation":"Sabab → Why."},
+    {"question":"___ are these books? — 20 000 so'm.","options":["How many","How much","How old"],"answer":"How much","explanation":"Narx → How much."},
+    {"question":"Is London a city? — Yes, ___.","options":["it isn't","he is","it is"],"answer":"it is","explanation":"London = it."},
+    {"question":"Are you busy? — Yes, ___.","options":["I'm","I am","you are"],"answer":"I am","explanation":"Qisqa ijobiy javobda qisqartma ishlatilmaydi: Yes, I am."},
+    {"question":"Is ice hot? — No, ___.","options":["it is","he isn't","it isn't"],"answer":"it isn't","explanation":"Ice = it, inkor → it isn't."},
+    {"question":"Are elephants big? — Yes, ___.","options":["they are","it is","we are"],"answer":"they are","explanation":"Elephants = they."}
+  ]
+}

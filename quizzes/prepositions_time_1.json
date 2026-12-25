@@ -1,0 +1,28 @@
+{
+  "title": "6. At/In/On (1)",
+  "description": "Vaqt predloglari: at, in, on",
+  "order": 61,
+  "time": 20,
+  "questions": [
+    {"question":"___ 5 o'clock","options":["at","on","in"],"answer":"at","explanation":"Soat bilan at."},
+    {"question":"___ Thursday","options":["on","at","in"],"answer":"on","explanation":"Hafta kuni bilan on."},
+    {"question":"___ noon","options":["on","in","at"],"answer":"at","explanation":"at noon."},
+    {"question":"___ 1995","options":["in","on","at"],"answer":"in","explanation":"Yil bilan in."},
+    {"question":"___ summer","options":["at","on","in"],"answer":"in","explanation":"Fasl bilan in."},
+    {"question":"___ 21 March","options":["on","at","in"],"answer":"on","explanation":"Sana bilan on."},
+    {"question":"___ midnight","options":["in","on","at"],"answer":"at","explanation":"at midnight."},
+    {"question":"___ the afternoon","options":["on","at","in"],"answer":"in","explanation":"in the afternoon."},
+    {"question":"___ April","options":["in","on","at"],"answer":"in","explanation":"Oy bilan in."},
+    {"question":"___ lunchtime","options":["at","in","on"],"answer":"at","explanation":"at lunchtime."},
+    {"question":"___ Sunday evening","options":["on","in","at"],"answer":"on","explanation":"Kun + evening → on."},
+    {"question":"___ the 21st century","options":["in","on","at"],"answer":"in","explanation":"Asr bilan in."},
+    {"question":"___ New Year's Day","options":["on","at","in"],"answer":"on","explanation":"Aniq kun → on."},
+    {"question":"The lesson starts ___ 9 o'clock.","options":["in","at","on"],"answer":"at","explanation":"Soat → at."},
+    {"question":"My sister was born ___ 2004.","options":["on","at","in"],"answer":"in","explanation":"Yil → in."},
+    {"question":"We visit our grandparents ___ Sundays.","options":["on","in","at"],"answer":"on","explanation":"Kunlar → on."},
+    {"question":"It is very hot in Khorezm ___ July.","options":["at","in","on"],"answer":"in","explanation":"Oy → in."},
+    {"question":"The shop closes ___ 6 p.m.","options":["at","on","in"],"answer":"at","explanation":"Aniq vaqt → at."},
+    {"question":"Navruz is ___ 21 March.","options":["on","at","in"],"answer":"on","explanation":"Sana → on."},
+    {"question":"I wake up early ___ the morning.","options":["on","in","at"],"answer":"in","explanation":"in the morning."}
+  ]
+}

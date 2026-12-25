@@ -1,0 +1,28 @@
+{
+  "title": "10. Can/Could (1)",
+  "description": "Can, can't, could, couldn't",
+  "order": 101,
+  "time": 20,
+  "questions": [
+    {"question":"I ___ swim very well. (qila olaman)","options":["am can","can","cans"],"answer":"can","explanation":"can hamma shaxsga bir xil."},
+    {"question":"She ___ speak English. (biladi)","options":["cans","is can","can"],"answer":"can","explanation":"can ga -s qo'shilmaydi."},
+    {"question":"Fish ___ swim.","options":["can't","can","couldn't"],"answer":"can","explanation":"Baliq suza oladi."},
+    {"question":"Fish ___ walk.","options":["can't","could","can"],"answer":"can't","explanation":"Baliq yura olmaydi."},
+    {"question":"He can ___ a horse.","options":["ride","rides","riding"],"answer":"ride","explanation":"can dan keyin fe'lning asosiy shakli."},
+    {"question":"They can ___ football.","options":["to play","play","playing"],"answer":"play","explanation":"can dan keyin to yo'q."},
+    {"question":"I'm sorry, I ___ come to your party. (ola olmayman)","options":["am not","can","can't"],"answer":"can't","explanation":"Inkor: can't."},
+    {"question":"It's too dark. I ___ see anything.","options":["can","don't can","can't"],"answer":"can't","explanation":"Qorong'ida ko'ra olmayman."},
+    {"question":"Please speak louder. I ___ hear you.","options":["can","can't","couldn't to"],"answer":"can't","explanation":"Hozir eshitolmayapman → can't."},
+    {"question":"We are on the 10th floor. We ___ see the whole city.","options":["can","cans","can't"],"answer":"can","explanation":"Balanddan ko'ra olamiz."},
+    {"question":"She lived in Moscow, so she ___ speak Russian.","options":["cans","can","can't"],"answer":"can","explanation":"Rus tilini biladi."},
+    {"question":"___ your sister sing?","options":["Can","Is","Does can"],"answer":"Can","explanation":"Savol: Can + ega + fe'l."},
+    {"question":"___ you drive?","options":["Can","Are","Do can"],"answer":"Can","explanation":"Can you drive?"},
+    {"question":"Can she cook? — Yes, ___.","options":["she is","she can","she cans"],"answer":"she can","explanation":"Qisqa javob: Yes, she can."},
+    {"question":"Can they fly? — No, ___.","options":["they aren't","they don't","they can't"],"answer":"they can't","explanation":"No, they can't."},
+    {"question":"I was tired but I ___ sleep.","options":["can't to","couldn't","don't"],"answer":"couldn't","explanation":"O'tgan zamon inkori → couldn't."},
+    {"question":"The door was locked and I ___ open it.","options":["could","couldn't","am not"],"answer":"couldn't","explanation":"was → couldn't."},
+    {"question":"He spoke too fast. I ___ understand him.","options":["couldn't","wasn't","could"],"answer":"couldn't","explanation":"spoke — o'tgan zamon."},
+    {"question":"When I was five, I ___ read.","options":["could","cans","can"],"answer":"could","explanation":"O'tgan zamondagi qobiliyat → could."},
+    {"question":"When he was a baby, he ___ walk.","options":["couldn't","can't","isn't"],"answer":"couldn't","explanation":"O'tgan zamon → couldn't."}
+  ]
+}

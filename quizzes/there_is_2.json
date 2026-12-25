@@ -1,0 +1,28 @@
+{
+  "title": "9. There is (2)",
+  "description": "There is va there are (2-qism)",
+  "order": 92,
+  "time": 20,
+  "questions": [
+    {"question":"___ a clock on the wall.","options":["There is","There are","It are"],"answer":"There is","explanation":"a clock birlik."},
+    {"question":"___ four seasons in a year.","options":["It is","There are","There is"],"answer":"There are","explanation":"four seasons ko'plik."},
+    {"question":"___ a train to Samarkand tonight?","options":["Are there","Is it","Is there"],"answer":"Is there","explanation":"a train birlik."},
+    {"question":"___ any windows in the room?","options":["Are there","Is there","Are they"],"answer":"Are there","explanation":"windows ko'plik."},
+    {"question":"Is there a zoo? — No, ___.","options":["there isn't","there aren't","it isn't"],"answer":"there isn't","explanation":"Qisqa javob: there isn't."},
+    {"question":"Are there any shops? — Yes, ___.","options":["they are","there is","there are"],"answer":"there are","explanation":"there are."},
+    {"question":"Is there a bank here? — Yes, ___.","options":["there are","it is","there is"],"answer":"there is","explanation":"there is."},
+    {"question":"I don't like this soup. ___ too salty.","options":["There are","It's","There's"],"answer":"It's","explanation":"Aniq narsa haqida → It."},
+    {"question":"___ something in my shoe.","options":["It's","There's","There are"],"answer":"There's","explanation":"Yangi narsa borligi → There is."},
+    {"question":"Look at that building! ___ very old.","options":["There's","It's","There are"],"answer":"It's","explanation":"Bino haqida → It."},
+    {"question":"___ ten o'clock.","options":["There are","There's","It's"],"answer":"It's","explanation":"Vaqt → It is."},
+    {"question":"___ very hot today.","options":["There are","It's","There's"],"answer":"It's","explanation":"Ob-havo → It is."},
+    {"question":"Ali has got a car. ___ a new car.","options":["There are","It's","There's"],"answer":"It's","explanation":"Mashina haqida → It."},
+    {"question":"___ any milk, but there is some juice.","options":["It isn't","There aren't","There isn't"],"answer":"There isn't","explanation":"milk sanalmaydi."},
+    {"question":"___ a book and two pens on the desk.","options":["They are","There is","There are"],"answer":"There is","explanation":"Birinchi ot birlik → There is."},
+    {"question":"___ two pens and a book on the desk.","options":["It is","There is","There are"],"answer":"There are","explanation":"Birinchi ot ko'plik → There are."},
+    {"question":"Qaysi gap to'g'ri?","options":["There is some eggs.","It are some eggs.","There are some eggs."],"answer":"There are some eggs.","explanation":"eggs ko'plik."},
+    {"question":"Qaysi gap to'g'ri?","options":["There isn't any bread.","There isn't some bread.","There aren't any bread."],"answer":"There isn't any bread.","explanation":"Inkorda isn't any."},
+    {"question":"Qaysi savol to'g'ri?","options":["There is a teacher here?","Is there a teacher here?","Are there a teacher here?"],"answer":"Is there a teacher here?","explanation":"Birlik savol: Is there."},
+    {"question":"How many rooms ___ in the house?","options":["there is","is there","are there"],"answer":"are there","explanation":"How many + are there."}
+  ]
+}

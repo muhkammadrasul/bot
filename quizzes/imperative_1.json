@@ -1,0 +1,28 @@
+{
+  "title": "12. Buyruq (1)",
+  "description": "Buyruq gaplar va Let's",
+  "order": 121,
+  "time": 20,
+  "questions": [
+    {"question":"___ up, please. (turing)","options":["Stands","Stand","Standing"],"answer":"Stand","explanation":"Buyruqda fe'lning asosiy shakli."},
+    {"question":"___ the door. (yoping)","options":["Close","Closes","To close"],"answer":"Close","explanation":"Asosiy shakl: Close."},
+    {"question":"___ quiet. (jim bo'ling)","options":["Be","Are","Is"],"answer":"Be","explanation":"to be ning buyrug'i → Be."},
+    {"question":"___ the text. (o'qing)","options":["Reads","Read","You reading"],"answer":"Read","explanation":"Read."},
+    {"question":"___ your name here. (yozing)","options":["Write","Writes","Writing"],"answer":"Write","explanation":"Write."},
+    {"question":"___ here, please. (keling)","options":["Come","Coming","Comes"],"answer":"Come","explanation":"Come here."},
+    {"question":"___ your books. (oching)","options":["Open","To open","Opens"],"answer":"Open","explanation":"Open."},
+    {"question":"___ to the teacher. (tinglang)","options":["Listening","Listen","Listens"],"answer":"Listen","explanation":"Listen to."},
+    {"question":"___ talk during the test.","options":["Not","Don't","No"],"answer":"Don't","explanation":"Inkor buyruq: Don't + fe'l."},
+    {"question":"___ eat in the library.","options":["Don't","Not","Doesn't"],"answer":"Don't","explanation":"Don't eat."},
+    {"question":"___ late.","options":["Don't be","Don't","Not be"],"answer":"Don't be","explanation":"be bilan inkor: Don't be."},
+    {"question":"___ touch the screen.","options":["Don't","No","Isn't"],"answer":"Don't","explanation":"Don't touch."},
+    {"question":"___ forget your homework.","options":["Aren't","Not","Don't"],"answer":"Don't","explanation":"Don't forget."},
+    {"question":"___ off the light. (o'chiring)","options":["Turning","Turns","Turn"],"answer":"Turn","explanation":"turn off."},
+    {"question":"___ for me. (kuting)","options":["Waits","Wait","Waiting"],"answer":"Wait","explanation":"wait for."},
+    {"question":"___ use your phone here.","options":["Don't","Not","No"],"answer":"Don't","explanation":"Don't use."},
+    {"question":"\"Yuguring!\" qanday bo'ladi?","options":["Runs!","Running!","Run!"],"answer":"Run!","explanation":"Asosiy shakl."},
+    {"question":"\"O'tiring, iltimos\" qanday bo'ladi?","options":["Sit down, please.","You sit down please?","Sits down, please."],"answer":"Sit down, please.","explanation":"Sit down."},
+    {"question":"\"Qo'rqmang\" qanday bo'ladi?","options":["Not afraid.","Don't afraid.","Don't be afraid."],"answer":"Don't be afraid.","explanation":"afraid sifat → be kerak."},
+    {"question":"\"Ehtiyot bo'ling\" qanday bo'ladi?","options":["Do careful.","Careful be.","Be careful."],"answer":"Be careful.","explanation":"Be + sifat."}
+  ]
+}

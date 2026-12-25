@@ -1,0 +1,28 @@
+{
+  "title": "13. Numbers (2)",
+  "description": "Sonlar va tartib sonlar (2-qism)",
+  "order": 132,
+  "time": 20,
+  "questions": [
+    {"question":"1st → ___","options":["oneth","first","firth"],"answer":"first","explanation":"1st — first."},
+    {"question":"2nd → ___","options":["twoth","secondth","second"],"answer":"second","explanation":"2nd — second."},
+    {"question":"3rd → ___","options":["threeth","thirth","third"],"answer":"third","explanation":"3rd — third."},
+    {"question":"4th → ___","options":["forth","fourst","fourth"],"answer":"fourth","explanation":"4th — fourth."},
+    {"question":"5th → ___","options":["fifth","fiftieth","fiveth"],"answer":"fifth","explanation":"5th — fifth."},
+    {"question":"6th → ___","options":["sixrd","sixth","sixst"],"answer":"sixth","explanation":"6th — sixth."},
+    {"question":"8th → ___","options":["eigth","eightth","eighth"],"answer":"eighth","explanation":"8th — eighth."},
+    {"question":"9th → ___","options":["nineth","ninth","nineteenth"],"answer":"ninth","explanation":"9th — ninth."},
+    {"question":"12th → ___","options":["twelfth","twentieth","twelveth"],"answer":"twelfth","explanation":"12th — twelfth."},
+    {"question":"20th → ___","options":["twentieth","twentyth","twelfth"],"answer":"twentieth","explanation":"20th — twentieth."},
+    {"question":"21st → ___","options":["twenty-oneth","twentieth-one","twenty-first"],"answer":"twenty-first","explanation":"21st — twenty-first."},
+    {"question":"A triangle has ___ sides.","options":["thirteen","third","three"],"answer":"three","explanation":"Uchburchakning 3 tomoni bor."},
+    {"question":"There are ___ months in a year.","options":["twenty","twelve","twelfth"],"answer":"twelve","explanation":"Yilda 12 oy."},
+    {"question":"There are ___ days in a week.","options":["seventh","seven","seventeen"],"answer":"seven","explanation":"Haftada 7 kun."},
+    {"question":"Navruz is on the ___ of March.","options":["twenty-one","twenty-oneth","twenty-first"],"answer":"twenty-first","explanation":"Sanada tartib son."},
+    {"question":"My birthday is on the ___ of May.","options":["fifteen","fifteenth","fivteenth"],"answer":"fifteenth","explanation":"Sanada tartib son: fifteenth."},
+    {"question":"January is the ___ month of the year.","options":["first","once","one"],"answer":"first","explanation":"Tartib son: first."},
+    {"question":"March is the ___ month.","options":["third","three","thirteenth"],"answer":"third","explanation":"Mart — 3-oy."},
+    {"question":"Five plus six is ___.","options":["eleven","twelve","fifty-six"],"answer":"eleven","explanation":"5 + 6 = 11."},
+    {"question":"Ten minus two is ___.","options":["twelve","eighth","eight"],"answer":"eight","explanation":"10 − 2 = 8."}
+  ]
+}

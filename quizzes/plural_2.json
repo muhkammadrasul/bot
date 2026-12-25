@@ -1,0 +1,28 @@
+{
+  "title": "4. Plural (2)",
+  "description": "Birlik va ko'plik (2-qism)",
+  "order": 42,
+  "time": 20,
+  "questions": [
+    {"question":"church → ___","options":["churchies","churches","churchs"],"answer":"churches","explanation":"-ch → -es."},
+    {"question":"shelf → ___","options":["shelfes","shelfs","shelves"],"answer":"shelves","explanation":"-f → -ves."},
+    {"question":"wolf → ___","options":["wolfs","wolves","wolfes"],"answer":"wolves","explanation":"wolf → wolves."},
+    {"question":"story → ___","options":["storys","storyes","stories"],"answer":"stories","explanation":"Undosh + y → -ies."},
+    {"question":"key → ___","options":["keyes","keys","keies"],"answer":"keys","explanation":"Unli + y → -s."},
+    {"question":"party → ___","options":["partys","partyes","parties"],"answer":"parties","explanation":"party → parties."},
+    {"question":"sheep → ___","options":["sheeps","sheep","sheepes"],"answer":"sheep","explanation":"sheep ko'plikda o'zgarmaydi."},
+    {"question":"person → ___ (odamlar)","options":["persones","peoples","people"],"answer":"people","explanation":"person → people."},
+    {"question":"I have two ___.","options":["cates","cat","cats"],"answer":"cats","explanation":"Two dan keyin ko'plik."},
+    {"question":"There are three ___ in the room.","options":["children","child","childs"],"answer":"children","explanation":"child → children."},
+    {"question":"My ___ are cold.","options":["foots","foot","feet"],"answer":"feet","explanation":"foot → feet."},
+    {"question":"Brush your ___ every day.","options":["tooths","teeth","toothes"],"answer":"teeth","explanation":"tooth → teeth."},
+    {"question":"Two ___ are waiting outside.","options":["woman","women","womans"],"answer":"women","explanation":"woman → women."},
+    {"question":"He has got five ___.","options":["books","book","bookes"],"answer":"books","explanation":"Five → ko'plik."},
+    {"question":"The police ___ here.","options":["am","are","is"],"answer":"are","explanation":"Police doim ko'plik → are."},
+    {"question":"The people here ___ friendly.","options":["are","is","am"],"answer":"are","explanation":"People ko'plik → are."},
+    {"question":"My glasses ___ on the table.","options":["are","am","is"],"answer":"are","explanation":"Glasses (ko'zoynak) doim ko'plik."},
+    {"question":"Many students ___ music.","options":["likes","like","liking"],"answer":"like","explanation":"Students ko'plik → like."},
+    {"question":"This man ___ in a bank.","options":["work","works","working"],"answer":"works","explanation":"Man birlik → works."},
+    {"question":"I can't find my shoes. Have you seen ___?","options":["them","they","it"],"answer":"them","explanation":"Shoes → them."}
+  ]
+}

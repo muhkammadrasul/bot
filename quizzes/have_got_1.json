@@ -1,0 +1,28 @@
+{
+  "title": "8. Have got (1)",
+  "description": "Have got va has got",
+  "order": 81,
+  "time": 20,
+  "questions": [
+    {"question":"I ___ a new bicycle.","options":["has got","have got","am got"],"answer":"have got","explanation":"I bilan have got."},
+    {"question":"My sister ___ two cats.","options":["is got","have got","has got"],"answer":"has got","explanation":"She → has got."},
+    {"question":"We ___ a big house.","options":["have got","are got","has got"],"answer":"have got","explanation":"We → have got."},
+    {"question":"He ___ a red car.","options":["has got","is got","have got"],"answer":"has got","explanation":"He → has got."},
+    {"question":"They ___ three children.","options":["have got","are got","has got"],"answer":"have got","explanation":"They → have got."},
+    {"question":"The room ___ two windows.","options":["have got","has got","is got"],"answer":"has got","explanation":"The room = it → has got."},
+    {"question":"Sevara ___ a brother.","options":["are got","have got","has got"],"answer":"has got","explanation":"Sevara = she."},
+    {"question":"You ___ beautiful eyes.","options":["have got","is got","has got"],"answer":"have got","explanation":"You → have got."},
+    {"question":"My parents ___ a garden.","options":["has got","is got","have got"],"answer":"have got","explanation":"Parents = they."},
+    {"question":"Our school ___ a big library.","options":["has got","are got","have got"],"answer":"has got","explanation":"School = it."},
+    {"question":"I ___ any milk. (yo'q)","options":["hasn't got","haven't got","am not got"],"answer":"haven't got","explanation":"Inkor: I haven't got."},
+    {"question":"My brother ___ a laptop. (yo'q)","options":["hasn't got","haven't got","isn't got"],"answer":"hasn't got","explanation":"He → hasn't got."},
+    {"question":"They ___ a car, so they take the bus.","options":["hasn't got","aren't got","haven't got"],"answer":"haven't got","explanation":"They → haven't got."},
+    {"question":"It's cold and I ___ a coat.","options":["haven't got","am not got","hasn't got"],"answer":"haven't got","explanation":"I → haven't got."},
+    {"question":"Bobur ___ any sisters.","options":["isn't got","haven't got","hasn't got"],"answer":"hasn't got","explanation":"Bobur = he."},
+    {"question":"___ you got a pen?","options":["Has","Are","Have"],"answer":"Have","explanation":"You → Have you got...?"},
+    {"question":"___ your sister got a phone?","options":["Have","Is","Has"],"answer":"Has","explanation":"She → Has."},
+    {"question":"___ they got a dog?","options":["Are","Has","Have"],"answer":"Have","explanation":"They → Have."},
+    {"question":"___ Ali got any brothers?","options":["Is","Have","Has"],"answer":"Has","explanation":"Ali = he → Has."},
+    {"question":"___ the hotel got a swimming pool?","options":["Have","Has","Is"],"answer":"Has","explanation":"Hotel = it → Has."}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "13. Numbers (1)",
+  "description": "Sonlar va tartib sonlar",
+  "order": 131,
+  "time": 20,
+  "questions": [
+    {"question":"3 → ___","options":["tree","third","three"],"answer":"three","explanation":"3 — three."},
+    {"question":"7 → ___","options":["seventh","seven","eleven"],"answer":"seven","explanation":"7 — seven."},
+    {"question":"11 → ___","options":["twelve","one one","eleven"],"answer":"eleven","explanation":"11 — eleven."},
+    {"question":"12 → ___","options":["twelve","twenty","twelfth"],"answer":"twelve","explanation":"12 — twelve."},
+    {"question":"13 → ___","options":["thirteen","thirty","three teen"],"answer":"thirteen","explanation":"13 — thirteen."},
+    {"question":"15 → ___","options":["fiveteen","fifty","fifteen"],"answer":"fifteen","explanation":"15 — fifteen."},
+    {"question":"18 → ___","options":["eighty","eighteen","eightteen"],"answer":"eighteen","explanation":"18 — eighteen."},
+    {"question":"20 → ___","options":["twenteen","twenty","twelve"],"answer":"twenty","explanation":"20 — twenty."},
+    {"question":"38 → ___","options":["thirty-eight","three-eight","thirteen-eight"],"answer":"thirty-eight","explanation":"38 — thirty-eight."},
+    {"question":"54 → ___","options":["fifty-four","fifteen-four","forty-five"],"answer":"fifty-four","explanation":"54 — fifty-four."},
+    {"question":"80 → ___","options":["eighteen","eightty","eighty"],"answer":"eighty","explanation":"80 — eighty."},
+    {"question":"99 → ___","options":["ninty-nine","ninety-nine","nineteen-nine"],"answer":"ninety-nine","explanation":"99 — ninety-nine."},
+    {"question":"100 → ___","options":["a hundredth","a thousand","a hundred"],"answer":"a hundred","explanation":"100 — a hundred."},
+    {"question":"250 → ___","options":["two hundred and fifteen","two hundreds fifty","two hundred and fifty"],"answer":"two hundred and fifty","explanation":"hundred ga -s qo'shilmaydi."},
+    {"question":"forty → ___","options":["40","44","14"],"answer":"40","explanation":"forty = 40."},
+    {"question":"sixty → ___","options":["66","16","60"],"answer":"60","explanation":"sixty = 60."},
+    {"question":"seventy-seven → ___","options":["77","707","17"],"answer":"77","explanation":"seventy-seven = 77."},
+    {"question":"a hundred and five → ___","options":["105","150","1005"],"answer":"105","explanation":"105."},
+    {"question":"one thousand → ___","options":["10 000","100","1 000"],"answer":"1 000","explanation":"thousand — ming."},
+    {"question":"one million → ___","options":["100 000","10 000 000","1 000 000"],"answer":"1 000 000","explanation":"million."}
+  ]
+}

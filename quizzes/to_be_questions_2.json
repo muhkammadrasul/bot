@@ -1,0 +1,28 @@
+{
+  "title": "3. To be? (2)",
+  "description": "\"To be\" bilan savollar va qisqa javoblar (2-qism)",
+  "order": 32,
+  "time": 20,
+  "questions": [
+    {"question":"___ your name Sardor?","options":["Am","Is","Are"],"answer":"Is","explanation":"Your name = it → Is."},
+    {"question":"___ your parents at home?","options":["Are","Am","Is"],"answer":"Are","explanation":"Parents (ko'plik) → Are."},
+    {"question":"___ she married?","options":["Are","Is","Am"],"answer":"Is","explanation":"She → Is."},
+    {"question":"___ we in the right room?","options":["Is","Am","Are"],"answer":"Are","explanation":"We → Are."},
+    {"question":"___ your father a doctor?","options":["Am","Is","Are"],"answer":"Is","explanation":"Your father = he → Is."},
+    {"question":"What ___ your name?","options":["are","am","is"],"answer":"is","explanation":"What is your name?"},
+    {"question":"How old ___ you?","options":["am","is","are"],"answer":"are","explanation":"You bilan → are."},
+    {"question":"Where ___ you from?","options":["am","are","is"],"answer":"are","explanation":"Where are you from?"},
+    {"question":"Who ___ those people?","options":["is","am","are"],"answer":"are","explanation":"People (ko'plik) → are."},
+    {"question":"How ___ your mother today?","options":["are","am","is"],"answer":"is","explanation":"Your mother = she → is."},
+    {"question":"Qaysi savol to'g'ri?","options":["He is at work?","Are he at work?","Is he at work?"],"answer":"Is he at work?","explanation":"So'roqda \"to be\" egadan oldin keladi."},
+    {"question":"Qaysi savol to'g'ri?","options":["Where are you now?","Where you are now?","Where is you now?"],"answer":"Where are you now?","explanation":"So'roq so'zi + are + you."},
+    {"question":"Qaysi savol to'g'ri?","options":["Why is you tired?","Why you are tired?","Why are you tired?"],"answer":"Why are you tired?","explanation":"Why + are + you."},
+    {"question":"Qaysi savol to'g'ri?","options":["Is the shops open?","Are the shops open?","The shops are open?"],"answer":"Are the shops open?","explanation":"Shops (ko'plik) → Are."},
+    {"question":"Qaysi savol to'g'ri?","options":["How much is this shirt?","How much are this shirt?","How much this shirt is?"],"answer":"How much is this shirt?","explanation":"This shirt (birlik) → is."},
+    {"question":"Is your mum a nurse? — Yes, ___.","options":["she isn't","she is","he is"],"answer":"she is","explanation":"Mum = she."},
+    {"question":"Are you hungry? — No, ___.","options":["I isn't","you aren't","I'm not"],"answer":"I'm not","explanation":"I uchun inkor: No, I'm not."},
+    {"question":"Are you and Ali brothers? — No, ___.","options":["you aren't","they isn't","we aren't"],"answer":"we aren't","explanation":"You and Ali haqida javob → we."},
+    {"question":"Is it cold today? — Yes, ___.","options":["they are","it isn't","it is"],"answer":"it is","explanation":"Ijobiy qisqa javob: Yes, it is."},
+    {"question":"Are the windows open? — No, ___.","options":["it isn't","they are","they aren't"],"answer":"they aren't","explanation":"Windows = they, inkor → aren't."}
+  ]
+}

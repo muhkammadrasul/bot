@@ -1,0 +1,28 @@
+{
+  "title": "11. 's / of (2)",
+  "description": "Egalik: 's, s' va of (2-qism)",
+  "order": 112,
+  "time": 20,
+  "questions": [
+    {"question":"\"O'qituvchining kaliti\"","options":["the teacher's key","the teacher key's","the key's teacher"],"answer":"the teacher's key","explanation":"teacher's."},
+    {"question":"\"Akamning xonasi\"","options":["my room's brother","my brother's room","my brother room"],"answer":"my brother's room","explanation":"brother's."},
+    {"question":"\"Buvimning uyi\"","options":["my house's grandmother","my grandmother's house","my grandmother house"],"answer":"my grandmother's house","explanation":"grandmother's."},
+    {"question":"\"Karimov janoblarining iti\"","options":["Mr's Karimov dog","Mr Karimov's dog","Mr Karimov dog's"],"answer":"Mr Karimov's dog","explanation":"'s familiyadan keyin."},
+    {"question":"\"Qizlarning xonasi\" (ikki qiz)","options":["the girl's room","the girls' room","the girls's room"],"answer":"the girls' room","explanation":"Ko'plik → girls'."},
+    {"question":"\"Ayollarning kiyimlari\"","options":["women's clothes","womens' clothes","womens clothes"],"answer":"women's clothes","explanation":"women → women's."},
+    {"question":"the car of my father → ___","options":["my fathers car","my car's father","my father's car"],"answer":"my father's car","explanation":"of → 's."},
+    {"question":"the bag of the teacher → ___","options":["the teacher's bag","the bag's teacher","the teacher bags"],"answer":"the teacher's bag","explanation":"teacher's bag."},
+    {"question":"the books of the students → ___","options":["the students' books","the books' students","the student's book"],"answer":"the students' books","explanation":"students'."},
+    {"question":"the phone of Dilnoza → ___","options":["Dilnoza's phone","phone's Dilnoza","Dilnoza phone"],"answer":"Dilnoza's phone","explanation":"Dilnoza's."},
+    {"question":"Whose shoes are these? — They're ___.","options":["Dilnoza","to Dilnoza","Dilnoza's"],"answer":"Dilnoza's","explanation":"Egalik → 's."},
+    {"question":"Whose car is this? — It's ___.","options":["Mr Karimov's","Mr Karimov","of Mr Karimov"],"answer":"Mr Karimov's","explanation":"'s bilan javob."},
+    {"question":"Dilnoza is married to Bobur. Bobur is Dilnoza's ___.","options":["wife","husband","brother"],"answer":"husband","explanation":"husband — er."},
+    {"question":"Dilnoza is married to Bobur. Dilnoza is Bobur's ___.","options":["wife","husband","sister"],"answer":"wife","explanation":"wife — xotin."},
+    {"question":"Aziz is Dilnoza's ___.","options":["wife","brother","sister"],"answer":"brother","explanation":"Aziz — erkak qarindosh: brother."},
+    {"question":"Bobur is Sardor's ___.","options":["father","daughter","mother"],"answer":"father","explanation":"father — ota."},
+    {"question":"Qaysi gap to'g'ri?","options":["This is my friend's bike.","This is bike my friend's.","This is my friend bike."],"answer":"This is my friend's bike.","explanation":"friend's bike."},
+    {"question":"Qaysi gap to'g'ri?","options":["Look at the cover of this book.","Look at this cover's book.","Look at the book of this cover."],"answer":"Look at the cover of this book.","explanation":"cover of this book."},
+    {"question":"When is ___ birthday? (akang)","options":["your brother","of your brother","your brother's"],"answer":"your brother's","explanation":"Odam → 's."},
+    {"question":"I met ___ yesterday. (Sevaraning akasi)","options":["Sevara brother","brother's Sevara","Sevara's brother"],"answer":"Sevara's brother","explanation":"Sevara's brother."}
+  ]
+}

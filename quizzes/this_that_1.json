@@ -1,0 +1,28 @@
+{
+  "title": "7. This/That (1)",
+  "description": "This, these, that, those",
+  "order": 71,
+  "time": 20,
+  "questions": [
+    {"question":"___ pencil (yaqin)","options":["those","these","this"],"answer":"this","explanation":"Yaqin, birlik → this."},
+    {"question":"___ apples (yaqin)","options":["that","this","these"],"answer":"these","explanation":"Yaqin, ko'plik → these."},
+    {"question":"___ mountain (uzoq)","options":["that","those","these"],"answer":"that","explanation":"Uzoq, birlik → that."},
+    {"question":"___ cars (uzoq)","options":["that","those","this"],"answer":"those","explanation":"Uzoq, ko'plik → those."},
+    {"question":"___ chair (yaqin)","options":["those","this","these"],"answer":"this","explanation":"chair birlik → this."},
+    {"question":"___ shoes (yaqin)","options":["this","that","these"],"answer":"these","explanation":"shoes ko'plik → these."},
+    {"question":"___ girl (uzoq)","options":["those","these","that"],"answer":"that","explanation":"girl birlik → that."},
+    {"question":"___ flowers (uzoq)","options":["those","this","that"],"answer":"those","explanation":"flowers ko'plik → those."},
+    {"question":"___ key (yaqin)","options":["those","this","these"],"answer":"this","explanation":"key birlik → this."},
+    {"question":"___ stars (uzoq)","options":["those","this","that"],"answer":"those","explanation":"stars ko'plik → those."},
+    {"question":"Do you like ___ pen? (qo'limda)","options":["this","those","these"],"answer":"this","explanation":"Qo'lda, birlik → this."},
+    {"question":"Look at ___ birds! (uzoqda)","options":["that","those","this"],"answer":"those","explanation":"Uzoq, ko'plik → those."},
+    {"question":"Who is ___ man? (uzoqda)","options":["that","these","those"],"answer":"that","explanation":"Uzoq, birlik → that."},
+    {"question":"___ cups are hot. (qo'limda)","options":["These","This","That"],"answer":"These","explanation":"Yaqin, ko'plik → These."},
+    {"question":"___ soup is delicious. (likopchamda)","options":["These","Those","This"],"answer":"This","explanation":"soup sanalmaydi, yaqin → This."},
+    {"question":"How much are ___ shoes? (uzoqda)","options":["this","that","those"],"answer":"those","explanation":"Uzoq, ko'plik → those."},
+    {"question":"___ phone is new. (qo'limda)","options":["This","Those","These"],"answer":"This","explanation":"Yaqin, birlik → This."},
+    {"question":"___ your keys? (qo'limda)","options":["Is these","Are these","Is this"],"answer":"Are these","explanation":"keys ko'plik → Are these."},
+    {"question":"___ your car? (uzoqda)","options":["Are that","Is that","Are those"],"answer":"Is that","explanation":"car birlik → Is that."},
+    {"question":"___ your bikes? (uzoqda)","options":["Are those","Is those","Is that"],"answer":"Are those","explanation":"bikes ko'plik → Are those."}
+  ]
+}

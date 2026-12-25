@@ -1,0 +1,28 @@
+{
+  "title": "8. Have got (2)",
+  "description": "Have got va has got (2-qism)",
+  "order": 82,
+  "time": 20,
+  "questions": [
+    {"question":"we have got → ___","options":["we're got","weve got","we've got"],"answer":"we've got","explanation":"have → 've."},
+    {"question":"he has got → ___","options":["he've got","he's got","his got"],"answer":"he's got","explanation":"has → 's."},
+    {"question":"I have not got → ___","options":["I hasn't got","I'm not got","I haven't got"],"answer":"I haven't got","explanation":"have not → haven't."},
+    {"question":"she has not got → ___","options":["she hasn't got","she isn't got","she haven't got"],"answer":"she hasn't got","explanation":"has not → hasn't."},
+    {"question":"Dilnoza ___ a headache.","options":["is got","has got","have got"],"answer":"has got","explanation":"She → has got."},
+    {"question":"My friends ___ new phones.","options":["have got","are got","has got"],"answer":"have got","explanation":"Friends = they."},
+    {"question":"A spider ___ eight legs.","options":["is got","has got","have got"],"answer":"has got","explanation":"A spider = it."},
+    {"question":"Birds ___ two wings.","options":["have got","are got","has got"],"answer":"have got","explanation":"Birds = they."},
+    {"question":"Have you got a sister? — Yes, ___.","options":["I am","I has","I have"],"answer":"I have","explanation":"Qisqa javob: Yes, I have."},
+    {"question":"Has he got a car? — No, ___.","options":["he hasn't","he isn't","he haven't"],"answer":"he hasn't","explanation":"He → hasn't."},
+    {"question":"Have they got a house? — Yes, ___.","options":["they have","they has","they are"],"answer":"they have","explanation":"They → have."},
+    {"question":"Has she got a cat? — Yes, ___.","options":["she has","she is","she have"],"answer":"she has","explanation":"She → has."},
+    {"question":"How much money ___ you got?","options":["are","has","have"],"answer":"have","explanation":"You → have."},
+    {"question":"What kind of phone ___ she got?","options":["has","have","is"],"answer":"has","explanation":"She → has."},
+    {"question":"How many pages ___ the book got?","options":["is","have","has"],"answer":"has","explanation":"The book = it → has."},
+    {"question":"Qaysi gap to'g'ri?","options":["He have got blue eyes.","He has got blue eyes.","He is got blue eyes."],"answer":"He has got blue eyes.","explanation":"He → has got."},
+    {"question":"Qaysi gap to'g'ri?","options":["We aren't got time.","We hasn't got time.","We haven't got time."],"answer":"We haven't got time.","explanation":"We → haven't got."},
+    {"question":"Qaysi savol to'g'ri?","options":["Has your friend got a laptop?","Have your friend got a laptop?","Your friend has got a laptop?"],"answer":"Has your friend got a laptop?","explanation":"Friend birlik → Has."},
+    {"question":"I ___ lunch at 1 o'clock every day. (ovqatlanmoq)","options":["have","has","have got"],"answer":"have","explanation":"\"have lunch\" — got qo'shilmaydi."},
+    {"question":"\"Uning (qiz) akasi bor\" qanday bo'ladi?","options":["She has got a brother.","She have got a brother.","She is a brother."],"answer":"She has got a brother.","explanation":"She → has got."}
+  ]
+}

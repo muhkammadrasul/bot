@@ -1,0 +1,28 @@
+{
+  "title": "10. Can/Could (2)",
+  "description": "Can, can't, could, couldn't (2-qism)",
+  "order": 102,
+  "time": 20,
+  "questions": [
+    {"question":"___ you open the window, please?","options":["Do","Can","Are"],"answer":"Can","explanation":"Iltimos: Can you...?"},
+    {"question":"___ I use your phone, please?","options":["Do you","Can","Am"],"answer":"Can","explanation":"Ruxsat so'rash: Can I...?"},
+    {"question":"___ you repeat the question, please?","options":["Am","Are","Could"],"answer":"Could","explanation":"Muloyim iltimos: Could you...?"},
+    {"question":"___ I sit here?","options":["Can","Am","Is"],"answer":"Can","explanation":"Ruxsat: Can I sit here?"},
+    {"question":"___ I have some water, please?","options":["Am","Are","Could"],"answer":"Could","explanation":"Muloyim so'rov: Could I have...?"},
+    {"question":"___ you help me, please?","options":["Am","Could","Are"],"answer":"Could","explanation":"Yordam so'rash: Could you...?"},
+    {"question":"Qaysi biri eng muloyim?","options":["Could you help me, please?","You help me.","Help me."],"answer":"Could you help me, please?","explanation":"Could — muloyim shakl."},
+    {"question":"Where is my bag? I ___ find it.","options":["can","can't","couldn't to"],"answer":"can't","explanation":"Hozir topolmayapman."},
+    {"question":"The shop is closed now. We ___ buy bread.","options":["can't","couldn't","can"],"answer":"can't","explanation":"now → can't."},
+    {"question":"It was very dark. We ___ read the sign.","options":["can't","aren't","couldn't"],"answer":"couldn't","explanation":"was → couldn't."},
+    {"question":"The music was too loud. I ___ hear her.","options":["couldn't","don't","could"],"answer":"couldn't","explanation":"was → couldn't."},
+    {"question":"My brother is a champion. He can ___ very fast.","options":["swim","swimming","swims"],"answer":"swim","explanation":"can + asosiy shakl."},
+    {"question":"Qaysi gap to'g'ri?","options":["He can plays chess.","He can play chess.","He cans play chess."],"answer":"He can play chess.","explanation":"can + play."},
+    {"question":"Qaysi gap to'g'ri?","options":["I can't swim.","I can't to swim.","I don't can swim."],"answer":"I can't swim.","explanation":"Inkor: can't + fe'l."},
+    {"question":"Qaysi savol to'g'ri?","options":["Does Aziz can cook?","Can Aziz cook?","Can Aziz cooks?"],"answer":"Can Aziz cook?","explanation":"Can + ega + asosiy fe'l."},
+    {"question":"cannot ning qisqa shakli qaysi?","options":["ca'nt","can't","cann't"],"answer":"can't","explanation":"cannot → can't."},
+    {"question":"could not ning qisqa shakli qaysi?","options":["could'nt","coudn't","couldn't"],"answer":"couldn't","explanation":"could not → couldn't."},
+    {"question":"Penguins are birds, but they ___ fly.","options":["can","could","can't"],"answer":"can't","explanation":"Pingvinlar ucha olmaydi."},
+    {"question":"How far ___ you run?","options":["can","are","is"],"answer":"can","explanation":"How far can you run?"},
+    {"question":"\"Men kecha kela olmadim\" qanday bo'ladi?","options":["I can't come yesterday.","I couldn't came yesterday.","I couldn't come yesterday."],"answer":"I couldn't come yesterday.","explanation":"O'tgan zamon: couldn't + come."}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "5. A/An (2)",
+  "description": "A va an artikllari (2-qism)",
+  "order": 52,
+  "time": 20,
+  "questions": [
+    {"question":"A parrot? It is ___.","options":["a bird","a insect","an bird"],"answer":"a bird","explanation":"To'tiqush — qush: a bird."},
+    {"question":"A bee? It is ___.","options":["a bird","a insect","an insect"],"answer":"an insect","explanation":"Ari — hasharot: an insect."},
+    {"question":"Football? It is ___.","options":["an sport","a vehicle","a sport"],"answer":"a sport","explanation":"Futbol — sport turi."},
+    {"question":"Italy? It is ___.","options":["a country","an country","a city"],"answer":"a country","explanation":"Italiya — davlat."},
+    {"question":"Tashkent? It is ___.","options":["a city","a country","an city"],"answer":"a city","explanation":"Toshkent — shahar."},
+    {"question":"A bus? It is ___.","options":["a drink","a vehicle","an vehicle"],"answer":"a vehicle","explanation":"Avtobus — transport."},
+    {"question":"An onion? It is ___.","options":["a drink","an vegetable","a vegetable"],"answer":"a vegetable","explanation":"Piyoz — sabzavot."},
+    {"question":"He flies planes. He is ___.","options":["a farmer","an pilot","a pilot"],"answer":"a pilot","explanation":"Uchuvchi — a pilot."},
+    {"question":"She designs buildings. She is ___.","options":["a mechanic","a architect","an architect"],"answer":"an architect","explanation":"architect unli → an."},
+    {"question":"He paints pictures. He is ___.","options":["a artist","a baker","an artist"],"answer":"an artist","explanation":"artist unli → an."},
+    {"question":"He makes bread. He is ___.","options":["an baker","a doctor","a baker"],"answer":"a baker","explanation":"Novvoy — a baker."},
+    {"question":"She repairs cars. She is ___.","options":["a mechanic","an architect","an mechanic"],"answer":"a mechanic","explanation":"Mexanik — a mechanic."},
+    {"question":"She works on a farm. She is ___.","options":["a farmer","an farmer","a pilot"],"answer":"a farmer","explanation":"Fermer — a farmer."},
+    {"question":"I have got ___ brothers.","options":["a","an","two"],"answer":"two","explanation":"Ko'plik oldidan a/an qo'yilmaydi."},
+    {"question":"These are ___ .","options":["a books","books","an books"],"answer":"books","explanation":"Ko'plikda a/an ishlatilmaydi."},
+    {"question":"Qaysi gap to'g'ri?","options":["I need a umbrella.","I need an umbrella.","I need umbrella."],"answer":"I need an umbrella.","explanation":"umbrella unli → an."},
+    {"question":"Qaysi gap to'g'ri?","options":["He eats an egg every morning.","He eats a egg every morning.","He eats egg every morning."],"answer":"He eats an egg every morning.","explanation":"egg → an."},
+    {"question":"Qaysi gap to'g'ri?","options":["Bukhara is a ancient city.","Bukhara is an ancient city.","Bukhara is ancient city."],"answer":"Bukhara is an ancient city.","explanation":"ancient unli → an."},
+    {"question":"Qaysi gap to'g'ri?","options":["She is doctor.","She is an doctor.","She is a doctor."],"answer":"She is a doctor.","explanation":"Kasb oldidan artikl kerak."},
+    {"question":"Qaysi gap to'g'ri?","options":["They are students.","They are an students.","They are a students."],"answer":"They are students.","explanation":"Ko'plikda artikl a/an yo'q."}
+  ]
+}

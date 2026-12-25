@@ -1,0 +1,28 @@
+{
+  "title": "6. At/In/On (2)",
+  "description": "Vaqt predloglari: at, in, on (2-qism)",
+  "order": 62,
+  "time": 20,
+  "questions": [
+    {"question":"The film begins ___ half past eight.","options":["at","on","in"],"answer":"at","explanation":"Soat → at."},
+    {"question":"Do you study English ___ the weekend?","options":["to","at","in"],"answer":"at","explanation":"at the weekend."},
+    {"question":"He goes to bed late ___ night.","options":["at","in","on"],"answer":"at","explanation":"at night."},
+    {"question":"We don't have classes ___ winter.","options":["at","in","on"],"answer":"in","explanation":"Fasl → in."},
+    {"question":"My birthday is ___ October.","options":["on","at","in"],"answer":"in","explanation":"Oy → in."},
+    {"question":"The meeting is ___ Tuesday morning.","options":["in","at","on"],"answer":"on","explanation":"Kun + morning → on."},
+    {"question":"The train leaves ___ 6.45.","options":["at","in","on"],"answer":"at","explanation":"Soat → at."},
+    {"question":"I'll finish my work ___ the end of the week.","options":["on","to","at"],"answer":"at","explanation":"at the end of."},
+    {"question":"It is 3:00. The bus leaves at 3:20. The bus leaves ___ twenty minutes.","options":["in","on","at"],"answer":"in","explanation":"Kelajakdagi muddat → in."},
+    {"question":"It is 2026. He finishes university ___ four years.","options":["at","on","in"],"answer":"in","explanation":"\"... dan keyin\" → in."},
+    {"question":"I'll see you ___ next Monday. (predlog kerakmi?)","options":["in","on","— (kerak emas)"],"answer":"— (kerak emas)","explanation":"next bilan predlog ishlatilmaydi."},
+    {"question":"She calls her mother ___ every day.","options":["in","— (kerak emas)","on"],"answer":"— (kerak emas)","explanation":"every bilan predlog yo'q."},
+    {"question":"We went to Samarkand ___ last summer.","options":["in","at","— (kerak emas)"],"answer":"— (kerak emas)","explanation":"last bilan predlog yo'q."},
+    {"question":"They are going to Tashkent ___ this weekend.","options":["on","— (kerak emas)","at"],"answer":"— (kerak emas)","explanation":"this bilan predlog yo'q."},
+    {"question":"What are you doing ___ tomorrow?","options":["in","— (kerak emas)","on"],"answer":"— (kerak emas)","explanation":"tomorrow oldidan predlog yo'q."},
+    {"question":"Does your sister work ___ Saturdays?","options":["in","at","on"],"answer":"on","explanation":"Hafta kuni → on."},
+    {"question":"My brother was born ___ the winter.","options":["at","on","in"],"answer":"in","explanation":"Fasl → in."},
+    {"question":"I never drink coffee ___ night.","options":["to","on","at"],"answer":"at","explanation":"at night."},
+    {"question":"The class starts ___ fifteen minutes.","options":["on","at","in"],"answer":"in","explanation":"Qancha vaqtdan keyin → in."},
+    {"question":"We met ___ 2019.","options":["in","at","on"],"answer":"in","explanation":"Yil → in."}
+  ]
+}

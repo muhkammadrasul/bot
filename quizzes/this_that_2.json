@@ -1,0 +1,28 @@
+{
+  "title": "7. This/That (2)",
+  "description": "This, these, that, those (2-qism)",
+  "order": 72,
+  "time": 20,
+  "questions": [
+    {"question":"___ tomatoes (yaqin)","options":["these","that","this"],"answer":"these","explanation":"tomatoes ko'plik → these."},
+    {"question":"___ city (yaqin)","options":["those","this","these"],"answer":"this","explanation":"city birlik → this."},
+    {"question":"___ bridge (uzoq)","options":["that","those","these"],"answer":"that","explanation":"bridge birlik → that."},
+    {"question":"___ boys (uzoq)","options":["this","that","those"],"answer":"those","explanation":"boys ko'plik → those."},
+    {"question":"___ windows (yaqin)","options":["these","that","this"],"answer":"these","explanation":"windows ko'plik → these."},
+    {"question":"___ hotel (uzoq)","options":["those","these","that"],"answer":"that","explanation":"hotel birlik → that."},
+    {"question":"___ jeans (yaqin)","options":["that","these","this"],"answer":"these","explanation":"jeans doim ko'plik."},
+    {"question":"___ building (uzoq)","options":["those","these","that"],"answer":"that","explanation":"building birlik → that."},
+    {"question":"___ hands are dirty. (o'zimniki)","options":["These","This","That"],"answer":"These","explanation":"Yaqin, ko'plik → These."},
+    {"question":"___ cars are very fast. (ko'cha narigi tomonida)","options":["That","Those","This"],"answer":"Those","explanation":"Uzoq, ko'plik → Those."},
+    {"question":"___ woman is my aunt. (eshik oldida, uzoqda)","options":["Those","These","That"],"answer":"That","explanation":"Uzoq, birlik → That."},
+    {"question":"This is a book. → Ko'pligi?","options":["These are books.","These is books.","This are books."],"answer":"These are books.","explanation":"this → these, is → are."},
+    {"question":"That is a tree. → Ko'pligi?","options":["That are trees.","Those is trees.","Those are trees."],"answer":"Those are trees.","explanation":"that → those."},
+    {"question":"___ this your bag?","options":["Are","Is","Am"],"answer":"Is","explanation":"this birlik → Is."},
+    {"question":"___ these your books?","options":["Is","Am","Are"],"answer":"Are","explanation":"these ko'plik → Are."},
+    {"question":"___ that your coat?","options":["Are","Is","Am"],"answer":"Is","explanation":"that birlik → Is."},
+    {"question":"___ those your shoes?","options":["Am","Is","Are"],"answer":"Are","explanation":"those ko'plik → Are."},
+    {"question":"Is this your phone? — Yes, ___.","options":["it is","this is it","they are"],"answer":"it is","explanation":"Javobda this → it."},
+    {"question":"Are those your keys? — Yes, ___.","options":["they are","it is","those is"],"answer":"they are","explanation":"Javobda those → they."},
+    {"question":"\"Ana u o'quvchilar\" qanday bo'ladi?","options":["that students","those students","these student"],"answer":"those students","explanation":"Uzoq, ko'plik → those + students."}
+  ]
+}
