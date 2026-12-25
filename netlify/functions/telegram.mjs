@@ -9,7 +9,7 @@ import {
   getJSON, setJSON, getText, setText, del, listKeys,
   esc, userName, fmtTime, parseTime, validTime, trunc,
 } from "../../lib/core.js";
-import { registerWizard, handleWizardText, userQuizzes } from "../../lib/wizard.js";
+import { registerWizard, handleWizardText, handleQuickQuiz, userQuizzes } from "../../lib/wizard.js";
 import { menuKeyboard, registerMenu } from "../../lib/menu.js";
 import { registerSched, handleSchedText, countSchedules } from "../../lib/sched.js";
 import { getUser, statsText } from "../../lib/stats.js";
@@ -202,6 +202,7 @@ bot.command("help", (ctx) =>
       "<b>O'z testlaringiz (shaxsiy chatda)</b>\n" +
       "/newquiz — yangi test yaratish\n" +
       "/vocab — lug'atdan test yaratish\n" +
+      "Tezkor usul: savollar to'plamini (Mavzu: ..., 1. savol, A) B) C), Javob: A) shunchaki tashlang yoki .txt fayl yuboring — quiz darhol tayyor bo'ladi\n" +
       "/mytests — mening testlarim\n\n" +
       "<b>Natijalar</b>\n" +
       "/mystats — statistika, seriya, nishonlar\n" +
@@ -557,6 +558,7 @@ bot.on("message:text", async (ctx) => {
 
   if (await handleWizardText(ctx)) return;
   if (await handleSchedText(ctx)) return;
+  if (await handleQuickQuiz(ctx)) return;
 
   const pending = await getJSON(`await/time/${ctx.chat.id}`);
   if (!pending || pending.userId !== ctx.from?.id) return;
