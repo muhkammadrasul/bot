@@ -9,7 +9,8 @@ import {
   getJSON, setJSON, getText, setText, del, listKeys,
   esc, userName, fmtTime, parseTime, validTime, trunc,
 } from "../../lib/core.js";
-import { registerWizard, handleWizardText } from "../../lib/wizard.js";
+import { registerWizard, handleWizardText, userQuizzes } from "../../lib/wizard.js";
+import { menuKeyboard, registerMenu } from "../../lib/menu.js";
 import { registerSched, handleSchedText, countSchedules } from "../../lib/sched.js";
 import { getUser, statsText } from "../../lib/stats.js";
 import { lastReport } from "../../lib/results.js";
@@ -20,12 +21,6 @@ import {
 const start = (chat, quizId, opts) => startQuiz(chat, quizId, opts);
 
 // ---------- yordamchilar ----------
-
-function quizListKeyboard() {
-  const kb = new InlineKeyboard();
-  for (const q of quizzes.values()) kb.text(`▶️ ${q.title}`, `start:${q.id}`).row();
-  return kb;
-}
 
 async function showPanel(ctx, targetId, edit) {
   const { chat, s } = await targetChat(targetId);
@@ -115,6 +110,7 @@ bot.on("channel_post:text", async (ctx) => {
 // Buyruqlar message:text handleridan OLDIN ro'yxatdan o'tishi shart (u hamma matnni to'xtatadi)
 registerSched(bot);
 registerWizard(bot);
+registerMenu(bot, userQuizzes);
 
 bot.command("start", async (ctx) => {
   const payload = ctx.match?.trim();
@@ -139,18 +135,10 @@ bot.command("start", async (ctx) => {
 
   if (ctx.chat.type !== "private") return ctx.reply("Test tanlash: /quiz");
 
-  const uname = ctx.me.username;
-  const kb = new InlineKeyboard();
-  for (const q of quizzes.values()) {
-    kb.text(`▶️ ${q.title}`, `start:${q.id}`).url("👥 Guruhda", `https://t.me/${uname}?startgroup=${q.id}`).row();
-  }
-  kb.text("📋 Testlarim", "q:l").text("➕ Yangi test", "q:new").row();
-  kb.text("📈 Statistika", "ms").text("⚙️ Sozlamalar", `s:${ctx.from.id}`).row();
-  kb.text("👥 Mening guruhlarim", "glist");
+  const kb = await menuKeyboard("s", ctx.from.id);
   await ctx.reply(
     "Salom! Men quiz botman 🎯\n\n" +
-      "▶️ — testni shu yerda yechish\n" +
-      "👥 Guruhda — botni guruhga qo'shib, testni o'sha yerda boshlash\n" +
+      "Darsni tanlang, keyin qismini: ▶️ — shu yerda yechish, 👥 — guruhda boshlash\n\n" +
       "📋 Testlarim / ➕ Yangi test — o'z testlaringizni yaratish va boshqarish\n" +
       "📈 Statistika — natijalaringiz, seriya va nishonlar\n" +
       "👥 Mening guruhlarim — guruhlaringizni boshqarish\n\n" +
@@ -164,7 +152,7 @@ bot.command("quiz", async (ctx) => {
   if (!enabledOf(await getChat(ctx.chat.id))) return ctx.reply(DISABLED_TEXT);
   const id = ctx.match?.trim();
   if (id) return start(ctx.chat, id, { startedBy: ctx.from?.id });
-  await ctx.reply("Qaysi testni boshlaymiz?", { reply_markup: quizListKeyboard() });
+  await ctx.reply("Qaysi testni boshlaymiz?", { reply_markup: await menuKeyboard("q", ctx.from?.id) });
 });
 
 bot.command("stop", async (ctx) => {
