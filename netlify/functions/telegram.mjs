@@ -11,6 +11,7 @@ import {
 } from "../../lib/core.js";
 import { registerWizard, handleWizardText, handleQuickQuiz, userQuizzes } from "../../lib/wizard.js";
 import { menuKeyboard, registerMenu } from "../../lib/menu.js";
+import { registerAccess } from "../../lib/access.js";
 import { registerSched, handleSchedText, countSchedules } from "../../lib/sched.js";
 import { getUser, statsText } from "../../lib/stats.js";
 import { lastReport } from "../../lib/results.js";
@@ -73,6 +74,8 @@ bot.use(async (ctx, next) => {
   }
   await next();
 });
+
+registerAccess();
 
 bot.on("my_chat_member", async (ctx) => {
   const status = ctx.myChatMember.new_chat_member.status;
