@@ -3,7 +3,7 @@ import { InlineKeyboard, Keyboard, webhookCallback } from "grammy";
 import {
   bot, TOKEN, SECRET, OWNER_ID, quizzes, ACCESS_LABELS, NO_ACCESS, ADMIN_ONLY, DISABLED_TEXT,
   TIME_CHOICES, MIN_TIME, MAX_TIME, MIN_PLAYERS_CHOICES, GAP_CHOICES, WAIT_CHOICES, TOGGLES,
-  getChat, updateChat, rememberChat, targetChat, timeOf, accessOf, managersOf, enabledOf, isGroupType,
+  getChat, updateChat, rememberChat, rememberUser, targetChat, timeOf, accessOf, managersOf, enabledOf, isGroupType,
   isAdmin, canManage, settingsPanel, lobbyText, lobbyKeyboard,
   getSession, readyNames, startQuiz, stopQuiz, getQuiz, setSiteUrl, botUsername,
   getJSON, setJSON, getText, setText, del, listKeys,
@@ -70,7 +70,12 @@ async function stopAndReport(ctx, chatId) {
 // ---------- bot qaysi guruhlarda ekanini kuzatish ----------
 
 bot.use(async (ctx, next) => {
-  if (ctx.chat && ctx.chat.type !== "private") await rememberChat(ctx.chat);
+  try {
+    if (ctx.chat && ctx.chat.type !== "private") await rememberChat(ctx.chat);
+    else if (ctx.chat && ctx.from) await rememberUser(ctx.from);
+  } catch (e) {
+    await reportError("track", e);
+  }
   await next();
 });
 
