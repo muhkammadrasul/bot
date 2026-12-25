@@ -26,7 +26,18 @@ const start = (chat, quizId, opts) => startQuiz(chat, quizId, opts);
 async function showPanel(ctx, targetId, edit) {
   const { chat, s } = await targetChat(targetId);
   const sc = isGroupType(chat.type) ? await countSchedules(chat.id) : 0;
-  const { text, kb } = settingsPanel(chat, s, ctx.chat.type, sc);
+  let { text, kb } = settingsPanel(chat, s, ctx.chat.type, sc);
+  // shaxsiy sozlamalarda guruhlar eng tepada: guruhga kirmasdan sozlash uchun
+  if (chat.type === "private") {
+    const groups = await adminGroups(ctx.from);
+    if (groups.length) {
+      const rows = groups.map((g) => [
+        { text: `${g.type === "channel" ? "📢" : "👥"} ${trunc(g.title ?? String(g.id), 40)} — sozlash`, callback_data: `s:${g.id}` },
+      ]);
+      kb = new InlineKeyboard([...rows, ...kb.inline_keyboard]);
+      text += "\n\n👆 <b>Guruh sozlamalari</b> (odam soni, kutish, kim boshqaradi) uchun yuqoridan guruhni tanlang.";
+    }
+  }
   if (edit) await ctx.editMessageText(text, { parse_mode: "HTML", reply_markup: kb }).catch(() => {});
   else await ctx.reply(text, { parse_mode: "HTML", reply_markup: kb });
 }
