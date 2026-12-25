@@ -12,6 +12,7 @@ import {
 import { registerWizard, handleWizardText, handleQuickQuiz, userQuizzes } from "../../lib/wizard.js";
 import { menuKeyboard, registerMenu } from "../../lib/menu.js";
 import { registerAccess } from "../../lib/access.js";
+import { registerGlobal } from "../../lib/global.js";
 import { registerSched, handleSchedText, countSchedules } from "../../lib/sched.js";
 import { getUser, statsText } from "../../lib/stats.js";
 import { lastReport } from "../../lib/results.js";
@@ -34,8 +35,9 @@ async function showPanel(ctx, targetId, edit) {
       const rows = groups.map((g) => [
         { text: `${g.type === "channel" ? "📢" : "👥"} ${trunc(g.title ?? String(g.id), 40)} — sozlash`, callback_data: `s:${g.id}` },
       ]);
-      kb = new InlineKeyboard([...rows, ...kb.inline_keyboard]);
-      text += "\n\n👆 <b>Guruh sozlamalari</b> (odam soni, kutish, kim boshqaradi) uchun yuqoridan guruhni tanlang.";
+      const all = [{ text: "🌐 Barcha guruhlar uchun sozlash", callback_data: "all" }];
+      kb = new InlineKeyboard([all, ...rows, ...kb.inline_keyboard]);
+      text += "\n\n👆 <b>Guruh sozlamalari</b> (odam soni, kutish, kim boshqaradi): yuqoridan hammasiga birdan yoki bitta guruhni tanlang.";
     }
   }
   if (edit) await ctx.editMessageText(text, { parse_mode: "HTML", reply_markup: kb }).catch(() => {});
@@ -87,6 +89,7 @@ bot.use(async (ctx, next) => {
 });
 
 registerAccess();
+registerGlobal(bot, adminGroups, (ctx) => showPanel(ctx, ctx.chat.id, true));
 
 bot.on("my_chat_member", async (ctx) => {
   const status = ctx.myChatMember.new_chat_member.status;
